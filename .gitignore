@@ -1,0 +1,4 @@
+# Izvirne fotografije (stran uporablja pomanjšane v images/)
+MEDIA/
+# Nastavitve Claude Code
+.claude/

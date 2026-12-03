@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Čorbica – domače jedi in bosanska kava, Celovška 159, Ljubljana</title>
+  <meta name="description" content="Čorbica v Ljubljani: domače jedi na žlico, bosanska kava in domače sladice. Celovška cesta 159, pon.–pet. 9.00–17.00. Dnevni meni vsak dan.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preload" as="image" href="images/corba.jpg">
+</head>
+<body>
+  <a class="skip" href="#vsebina">Preskoči na vsebino</a>
+
+  <header class="glava" id="glava">
+    <a class="znak" href="#" aria-label="Čorbica, na vrh strani">
+      Čorbica
+      <svg class="znak__pribor" viewBox="0 0 120 22" aria-hidden="true">
+        <path d="M6 7h62c4 0 6-2 14-2 9 0 14 2 14 4s-5 4-14 4c-8 0-10-2-14-2H6z" />
+        <path d="M6 17h62M68 15h30M68 17h30M68 19h30" />
+      </svg>
+    </a>
+    <button class="glava__meni" type="button" aria-expanded="false" aria-controls="navigacija">Meni</button>
+    <nav class="nav" id="navigacija" aria-label="Glavna navigacija">
+      <a href="#danes">Danes</a>
+      <a href="#jedi">Jedi</a>
+      <a href="#sladice">Sladice</a>
+      <a href="#catering">Catering</a>
+      <a href="#kontakt">Kontakt</a>
+      <a class="nav__klic" href="tel:+38668611564">068 611 564</a>
+    </nav>
+  </header>
+
+  <main id="vsebina">
+    <section class="uvod" aria-labelledby="uvod-naslov">
+      <img class="uvod__slika" src="images/corba.jpg" alt="Krožnik domače čorbe z zelenjavo in peteršiljem" width="876" height="1144">
+      <div class="uvod__vsebina">
+        <h1 id="uvod-naslov">Čorbica</h1>
+        <p class="uvod__geslo">Domače jedi in bosanska kava.<br>Vse na žlico, na Celovški 159.</p>
+        <p class="uvod__stanje" id="stanje">Pon.–pet. 9.00–17.00</p>
+        <div class="uvod__gumbi">
+          <a class="gumb gumb--poln" href="#danes">Danes na meniju</a>
+          <a class="gumb" href="tel:+38668611564">Pokliči 068 611 564</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="o-nas" aria-labelledby="o-nas-naslov">
+      <h2 id="o-nas-naslov">Kuhano kot doma</h2>
+      <p>V Čorbici vsak delavnik skuhamo nekaj domačih jedi: čorbe in enolončnice, sarme, polnjene paprike, golaž. Zraven je bosanska kava, za konec pa kos domačega kolača iz vitrine.</p>
+    </section>
+
+    <section class="danes" id="danes" aria-labelledby="danes-naslov">
+      <div class="sekcija-glava danes__glava">
+        <h2 id="danes-naslov">Danes nudimo</h2>
+        <p>Meni objavimo vsak delavnik med 10.00 in 10.30. Današnji je prvi, levo zgoraj.</p>
+      </div>
+      <div class="danes__instagram">
+        <iframe src="https://www.instagram.com/corbica_ljubljana/embed/" title="Zadnje objave z dnevnim menijem na Instagramu @corbica_ljubljana" loading="lazy" scrolling="no"></iframe>
+      </div>
+      <p class="danes__opomba">Se ne prikaže? Meni najdete na <a href="https://www.instagram.com/corbica_ljubljana/" rel="noopener">Instagramu @corbica_ljubljana</a> ali nas pokličite na <a href="tel:+38668611564">068&nbsp;611&nbsp;564</a>.</p>
+    </section>
+
+    <section class="jedi" id="jedi" aria-labelledby="jedi-naslov">
+      <div class="sekcija-glava">
+        <h2 id="jedi-naslov">Iz naše kuhinje</h2>
+        <p>Jedi, ki jih pogosto najdete na dnevnem meniju.</p>
+      </div>
+      <ul class="mozaik">
+        <li class="mozaik__velika">
+          <img src="images/golaz-s-cmoki.jpg" alt="Goveji golaž s kruhovimi cmoki v glinasti posodi" width="1160" height="1176" loading="lazy">
+          <span>Golaž s cmoki</span>
+        </li>
+        <li>
+          <img src="images/sarme.jpg" alt="Sarme na pireju v glinasti ponvici" width="886" height="1133" loading="lazy">
+          <span>Sarme s pirejem</span>
+        </li>
+        <li>
+          <img src="images/polnjene-paprike.jpg" alt="Polnjene paprike v paradižnikovi omaki na pireju" width="1179" height="1173" loading="lazy">
+          <span>Polnjene paprike</span>
+        </li>
+        <li>
+          <img src="images/musaka.jpg" alt="Kos musake s kislo smetano" width="897" height="1126" loading="lazy">
+          <span>Musaka</span>
+        </li>
+        <li>
+          <img src="images/mesne-kroglice.jpg" alt="Mesne kroglice v paradižnikovi omaki na pireju" width="878" height="1173" loading="lazy">
+          <span>Mesne kroglice s pirejem</span>
+        </li>
+        <li class="mozaik__siroka">
+          <img src="images/pohani-zvitki.jpg" alt="Pohana zvitka s pomfrijem, majonezo in kečapom" width="884" height="1143" loading="lazy">
+          <span>Pohani zvitki s pomfrijem</span>
+        </li>
+        <li class="mozaik__siroka mozaik__besedilo">
+          <p>Na tabli je vsak dan kaj drugega: juha, nekaj jedi na žlico in glavna jed s prilogo.</p>
+          <a href="#danes">Poglejte današnji meni</a>
+        </li>
+      </ul>
+    </section>
+
+    <section class="sladice" id="sladice" aria-labelledby="sladice-naslov">
+      <div class="sladice__besedilo">
+        <h2 id="sladice-naslov">Sladice iz vitrine</h2>
+        <p>Domači kolači pod steklenim zvonom, vsak dan drugačni. Najbolje se podajo k bosanski kavi iz džezve.</p>      </div>
+      <ul class="sladice__galerija">
+        <li>
+          <img src="images/marmorni-kolac.jpg" alt="Marmorni kolač s čokoladno glazuro pod steklenim zvonom" width="871" height="1192" loading="lazy">
+          <span>Marmorni kolač s čokoladno glazuro</span>
+        </li>
+        <li>
+          <img src="images/malinov-kolac.jpg" alt="Rezine biskvita z malinami in sladkorjem v prahu" width="851" height="1111" loading="lazy">
+          <span>Biskvit z malinami</span>
+        </li>
+        <li>
+          <img src="images/skutni-kolac.jpg" alt="Skutni kolač z marmelado in drobljenci" width="866" height="1163" loading="lazy">
+          <span>Skutni kolač z drobljenci</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="catering" id="catering" aria-labelledby="catering-naslov">
+      <h2 id="catering-naslov">Catering</h2>
+      <p>Za praznovanja, sestanke in dogodke pripravimo domače jedi in sladice po dogovoru. Pokličite nas in skupaj sestavimo meni.</p>
+      <a class="gumb gumb--svetel" href="tel:+38668611564">Pokliči 068 611 564</a>
+    </section>
+
+    <section class="kontakt" id="kontakt" aria-labelledby="kontakt-naslov">
+      <div class="kontakt__podatki">
+        <h2 id="kontakt-naslov">Kje smo</h2>
+        <dl>
+          <dt>Naslov</dt>
+          <dd><address>Celovška cesta 159<br>1000 Ljubljana</address></dd>
+          <dt>Telefon</dt>
+          <dd><a href="tel:+38668611564">+386 68 611 564</a></dd>
+          <dt>Odprto</dt>
+          <dd>Ponedeljek–petek: 9.00–17.00<br>Sobota in nedelja: zaprto</dd>
+          <dt>Instagram</dt>
+          <dd><a href="https://www.instagram.com/corbica_ljubljana/" rel="noopener">@corbica_ljubljana</a></dd>
+        </dl>
+        <a class="gumb gumb--poln" href="https://www.google.com/maps/dir/?api=1&amp;destination=Celov%C5%A1ka+cesta+159%2C+1000+Ljubljana" rel="noopener">Pot do nas</a>
+      </div>
+      <div class="kontakt__zemljevid">
+        <iframe title="Zemljevid: Čorbica, Celovška cesta 159, Ljubljana" src="https://maps.google.com/maps?q=Celov%C5%A1ka%20cesta%20159%2C%201000%20Ljubljana&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="noga">
+    <p class="noga__znak">Čorbica</p>
+    <p>Domače, sveže, okusno.</p>
+    <p>Celovška cesta 159, Ljubljana. <a href="tel:+38668611564">+386 68 611 564</a></p>
+    <p class="noga__copy">© <span id="leto">2026</span> Čorbica</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
