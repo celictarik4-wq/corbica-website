@@ -7,8 +7,11 @@
   --oreh: #34261d;
   --oreh-svetel: #5a463a;
   --glazura: #d08a3a;
+  --tabla: #1e2220;
+  --kreda: #eeebe2;
 
   --pisava: "Zilla Slab", Georgia, serif;
+  --kreda-pisava: "Caveat Brush", "Comic Sans MS", cursive;
 
   --sirina: 72rem;
   --rob: clamp(1.25rem, 5vw, 3rem);
@@ -159,7 +162,7 @@ a:hover { color: var(--opeka-temna); }
   background: var(--krem);
   display: grid; justify-items: center; gap: 1.5rem;
 }
-.danes__glava {
+.danes .danes__glava {
   flex-direction: column; align-items: center; gap: 0.5rem;
   margin: 0; text-align: center;
 }
@@ -177,6 +180,40 @@ a:hover { color: var(--opeka-temna); }
   display: block; width: 100%; border: 0; border-radius: 3px; background: #fff;
   height: calc(66.7cqw + 10.5rem); /* mreža 3×2 objav + glava profila */
 }
+/* tabla, ko je današnji meni vpisan v menu.json */
+.tabla {
+  width: min(100%, 44rem);
+  padding: clamp(0.7rem, 1.6vw, 1rem);
+  border-radius: 6px;
+  background: linear-gradient(135deg, #c77b33, #9a5522 40%, #c98a45 70%, #8d4b1d);
+  box-shadow: 0 1.5rem 3rem -1.5rem rgba(52, 38, 29, 0.55);
+}
+.tabla[hidden], .danes__instagram[hidden] { display: none; }
+.tabla__notranjost {
+  padding: clamp(1.75rem, 5vw, 3rem) clamp(1.25rem, 5vw, 3.25rem);
+  background:
+    radial-gradient(ellipse at 30% 20%, rgba(255, 255, 255, 0.06), transparent 60%),
+    radial-gradient(ellipse at 80% 90%, rgba(255, 255, 255, 0.04), transparent 50%),
+    var(--tabla);
+  color: var(--kreda);
+  font-family: var(--kreda-pisava);
+}
+.tabla__naslov, .tabla__podnaslov {
+  font-family: var(--kreda-pisava); font-weight: 400;
+  text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.18em;
+}
+.tabla__naslov { font-size: clamp(2.4rem, 7vw, 3.6rem); text-align: center; margin-bottom: 1.25rem; }
+.tabla__podnaslov { font-size: clamp(1.9rem, 5vw, 2.5rem); line-height: 1.1; margin: 1.75rem 0 0; }
+.tabla__seznam { list-style: none; margin: 0.75rem 0 0; padding: 0; }
+.tabla__seznam li {
+  display: grid; grid-template-columns: 1fr auto; align-items: baseline; gap: 1rem;
+  padding: 0.45rem 0;
+  font-size: clamp(1.3rem, 3.4vw, 1.65rem); line-height: 1.25;
+}
+.tabla__seznam li + li { border-top: 1px dashed rgba(238, 235, 226, 0.18); }
+.tabla__dodatek { display: block; font-size: 0.85em; color: color-mix(in srgb, var(--kreda) 72%, transparent); }
+.tabla__cena { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.tabla__tek { margin: 2rem 0 0; text-align: center; font-size: clamp(2.2rem, 6vw, 3rem); line-height: 1; transform: rotate(-3deg); }
 .danes__opomba { margin: 0; max-width: 38rem; text-align: center; font-size: 1rem; color: var(--oreh-svetel); }
 
 /* ---------- Jedi (mozaik) ---------- */

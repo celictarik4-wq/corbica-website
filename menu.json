@@ -1,0 +1,15 @@
+{
+  "datum": "2026-12-03",
+  "vir": "https://www.instagram.com/corbica_ljubljana/p/DgewuXNR-Vq/",
+  "jedi": [
+    { "ime": "Hokaido bučna juha", "cena": 6 },
+    { "ime": "Boranija s piščancem", "cena": 8 },
+    { "ime": "Jota s kislim zeljem in piščančjo klobaso", "cena": 8 },
+    { "ime": "Sarme s pirejem", "cena": 11 },
+    { "ime": "Piščančji dunajc s praženim krompirjem", "dodatek": "solata", "cena": 12 },
+    { "ime": "Goveji golaž s pirejem", "dodatek": "solata", "cena": 13 }
+  ],
+  "sladko": [
+    { "ime": "Palačinke z Linolado in Plazmo", "cena": 4 }
+  ]
+}

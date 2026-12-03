@@ -7,7 +7,7 @@
   <meta name="description" content="Čorbica v Ljubljani: domače jedi na žlico, bosanska kava in domače sladice. Celovška cesta 159, pon.–pet. 9.00–17.00. Dnevni meni vsak dan.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Zilla+Slab:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <link rel="preload" as="image" href="images/corba.jpg">
 </head>
@@ -54,13 +54,22 @@
 
     <section class="danes" id="danes" aria-labelledby="danes-naslov">
       <div class="sekcija-glava danes__glava">
-        <h2 id="danes-naslov">Danes nudimo</h2>
-        <p>Meni objavimo vsak delavnik med 10.00 in 10.30. Današnji je prvi, levo zgoraj.</p>
+        <h2 id="danes-naslov">Dnevni meni</h2>
+        <p id="meni-podnaslov">Meni objavimo vsak delavnik med 10.00 in 10.30. Današnji je prvi, levo zgoraj.</p>
       </div>
-      <div class="danes__instagram">
+      <div class="tabla" id="tabla" hidden>
+        <div class="tabla__notranjost">
+          <h3 class="tabla__naslov">Danes nudimo</h3>
+          <ul class="tabla__seznam" id="meni-jedi"></ul>
+          <h4 class="tabla__podnaslov" id="meni-sladko-naslov">Sladko</h4>
+          <ul class="tabla__seznam" id="meni-sladko"></ul>
+          <p class="tabla__tek">Dober tek!</p>
+        </div>
+      </div>
+      <div class="danes__instagram" id="meni-instagram">
         <iframe src="https://www.instagram.com/corbica_ljubljana/embed/" title="Zadnje objave z dnevnim menijem na Instagramu @corbica_ljubljana" loading="lazy" scrolling="no"></iframe>
       </div>
-      <p class="danes__opomba">Se ne prikaže? Meni najdete na <a href="https://www.instagram.com/corbica_ljubljana/" rel="noopener">Instagramu @corbica_ljubljana</a> ali nas pokličite na <a href="tel:+38668611564">068&nbsp;611&nbsp;564</a>.</p>
+      <p class="danes__opomba" id="meni-opomba">Se ne prikaže? Meni najdete na <a href="https://www.instagram.com/corbica_ljubljana/" rel="noopener">Instagramu @corbica_ljubljana</a> ali nas pokličite na <a href="tel:+38668611564">068&nbsp;611&nbsp;564</a>.</p>
     </section>
 
     <section class="jedi" id="jedi" aria-labelledby="jedi-naslov">
